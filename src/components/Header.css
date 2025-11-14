@@ -1,0 +1,96 @@
+/* css with grid */
+
+.container {
+  display: flex;
+  justify-content: space-between; /* Brand left, navbar-section right */
+  align-items: center;
+  padding: 10px 20px;
+  background-color: grey;
+}
+
+.brand img {
+  max-width: 150px;
+  height: auto;
+}
+
+.navbar-section {
+  display: flex;
+  align-items: center;
+  gap: 30px; /* Space between navbar and button */
+}
+
+.navbar ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar .nav-items a {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+  font-weight: 500;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.navbar .nav-items a:hover {
+  color: #ff9800;
+  border-bottom: 2px solid #ff9800;
+}
+
+.buttons button {
+  background-color: #ff9800;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.buttons button:hover {
+  background-color: #e68900;
+}
+
+
+.hamburger{
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Responsiveness Style  */
+
+/* let's add media query */
+
+@media (max-width:700px){
+
+    .navbar-section{
+        display: none;
+        flex-direction: column;
+        gap: 20px;
+        /* it will get attached to near parent element header */
+        position: absolute;
+        background-color: bisque;
+        top: 60px;
+        right: 20px;
+    }
+
+    .navbar-section.open{
+        display: flex;
+        gap: 10px;
+    }
+
+    .navbar ul{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .hamburger{
+        display: block;
+    }
+
+}

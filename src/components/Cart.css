@@ -1,0 +1,18 @@
+.cart-list{
+    /* border: 1px solid red; */
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin: 10px 200px;
+}
+
+ ul li{
+    /* border-bottom: 1px solid black; */
+    list-style: none;
+}
+
+.cart-list .cart-item img{
+    width: 70px;
+    height: auto;
+    object-fit: cover;
+}
